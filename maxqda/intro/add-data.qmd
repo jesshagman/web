@@ -52,4 +52,3 @@ If you have video or audio of interviews or focus groups, you may want to create
 # Survey Data
 
 MAXQDA can be used to analyze survey data
-

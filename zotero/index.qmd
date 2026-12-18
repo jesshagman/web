@@ -1,0 +1,44 @@
+---
+title: "A Zotero Workflow" 
+draft: true
+---
+
+# Set up
+
+You'll need Zotero, which you can download for free from the Zotero website.
+
+# Get data in Zotero
+
+## From saved files
+
+This is the option to use if you've been collecting PDFs of articles on your computer or cloud storage system. Articles tend to have doi numbers included, which allows Zotero to search for a citation and link it to the PDF you have added to Zotero.
+
+### The process
+
+1.  Locate the files on your computer you want to bring into Zotero
+2.  Drag and drop the files from your file system.
+3.  Zotero will likely to try to identify a parent item automatically. But if not, right click on the file and choose the option to
+
+## From websites and databases
+
+## Using standard numbers (dois, PMIDs, and ISBNs)
+
+## Creating book sections
+
+## Import from file
+
+# Clean data
+
+# Organize
+
+## Collections
+
+## Saved searches
+
+## Tags
+
+# Read
+
+# Write
+
+# Cite

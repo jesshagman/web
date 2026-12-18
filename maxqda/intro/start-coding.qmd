@@ -2,3 +2,7 @@
 title: "Start coding in MAXQDA"
 draft: true
 ---
+
+How you code will depend on what you need to know about your data.
+
+![](images/Screenshot 2026-10-26 at 9.32.20 AM.png)
