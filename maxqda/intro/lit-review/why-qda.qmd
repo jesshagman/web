@@ -1,0 +1,12 @@
+---
+title: "Why use qualitative data analysis software for your literature review?"
+draft: true
+---
+
+There are many tools you could use for conducting a literature review, including tools you probably already have on your computer like Zotero (or another citation manager) and tools for reading and marking up PDF files.
+
+Or maybe you prefer to use printed versions of your documents and notes.
+
+If those strategies are working for you, then you should continue that approach. However, using qualitative data analysis software can be valuable in situations where you are working with many documents or find yourself becoming overwhelmed with managing the information you need to synthesize in your review.
+
+You may want to use QDA software like MAXQDA for the following benefits:
